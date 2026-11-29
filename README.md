@@ -69,7 +69,7 @@ NepaliDateWizard/
 │
 
 ├── Images/
-│   └── nepal.png
+│   └── nepalflag.png
 │
 └── screenshots/
     └── widget\-preview.png
